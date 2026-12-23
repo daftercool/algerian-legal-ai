@@ -1,0 +1,16 @@
+# EXPERIMENTAL full fine-tuning. Needs ~16 bytes/param of GPU memory (weights+grads+Adam states).
+mode: full
+base_model: Qwen/Qwen2.5-0.5B-Instruct
+train_file: data/processed/sft_train.jsonl
+val_file: data/processed/sft_val.jsonl
+output_dir: models/full_run1
+seed: 42
+max_length: 1024
+epochs: 2
+learning_rate: 1.0e-5
+per_device_batch_size: 2
+grad_accum: 8
+lora: {r: 16, alpha: 32, dropout: 0.05, target_modules: all-linear}   # ignored in full mode
+eval_steps: 25
+save_steps: 25
+mlflow_experiment: algerian-legal-ai

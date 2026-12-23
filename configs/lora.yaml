@@ -1,0 +1,16 @@
+# LoRA SFT (fp16/bf16 base weights). Works on CPU for tiny models; GPU recommended for >=0.5B.
+mode: lora
+base_model: Qwen/Qwen2.5-0.5B-Instruct
+train_file: data/processed/sft_train.jsonl
+val_file: data/processed/sft_val.jsonl
+output_dir: models/lora_run1
+seed: 42
+max_length: 1024
+epochs: 3
+learning_rate: 2.0e-4
+per_device_batch_size: 4
+grad_accum: 4
+lora: {r: 16, alpha: 32, dropout: 0.05, target_modules: all-linear}
+eval_steps: 25
+save_steps: 25
+mlflow_experiment: algerian-legal-ai

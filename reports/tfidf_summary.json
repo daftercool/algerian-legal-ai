@@ -1,0 +1,15 @@
+{
+  "model": "tfidf_logreg",
+  "train_n": 135,
+  "data": "SYNTHETIC starter set",
+  "val": {
+    "accuracy": 0.4,
+    "macro_f1": 0.3652421652421653,
+    "n": 30
+  },
+  "test": {
+    "accuracy": 0.36666666666666664,
+    "macro_f1": 0.34269619269619267,
+    "n": 30
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "bm25/legal-chunking": {
+    "method": "bm25",
+    "k": 3,
+    "n_queries": 12,
+    "recall@3": 0.8888888888888888,
+    "recall@1": 0.8888888888888888,
+    "mrr": 0.8888888888888888,
+    "citation_precision": 0.42105263157894735,
+    "abstention": {
+      "n_answerable": 9,
+      "n_unanswerable": 3,
+      "abstention_precision": 0.75,
+      "abstention_recall": 1.0,
+      "over_abstention_rate": 0.1111111111111111,
+      "unsupported_answer_rate": 0.0
+    },
+    "by_language": {
+      "fr": {
+        "n": 6,
+        "hit@k_answerable": 1.0,
+        "abstain_rate": 0.16666666666666666
+      },
+      "en": {
+        "n": 2,
+        "hit@k_answerable": 0.0,
+        "abstain_rate": 1.0
+      },
+      "ar": {
+        "n": 4,
+        "hit@k_answerable": 1.0,
+        "abstain_rate": 0.25
+      }
+    },
+    "faithfulness": null,
+    "faithfulness_note": "not computed: no faithfulness_fn supplied (pending)",
+    "latency": {
+      "mean_ms": 0.3782419166687608,
+      "p50_ms": 0.3683675000729636,
+      "p95_ms": 0.6985739999947782,
+      "n": 12
+    },
+    "peak_rss_mb": 218.3,
+    "benchmark_is_synthetic": true
+  },
+  "bm25/fixed-chunking": {
+    "method": "bm25",
+    "k": 3,
+    "n_queries": 12,
+    "recall@3": 0.8888888888888888,
+    "recall@1": 0.8888888888888888,
+    "mrr": 0.8888888888888888,
+    "citation_precision": 0.5,
+    "abstention": {
+      "n_answerable": 9,
+      "n_unanswerable": 3,
+      "abstention_precision": 0.75,
+      "abstention_recall": 1.0,
+      "over_abstention_rate": 0.1111111111111111,
+      "unsupported_answer_rate": 0.0
+    },
+    "by_language": {
+      "fr": {
+        "n": 6,
+        "hit@k_answerable": 1.0,
+        "abstain_rate": 0.16666666666666666
+      },
+      "en": {
+        "n": 2,
+        "hit@k_answerable": 0.0,
+        "abstain_rate": 1.0
+      },
+      "ar": {
+        "n": 4,
+        "hit@k_answerable": 1.0,
+        "abstain_rate": 0.25
+      }
+    },
+    "faithfulness": null,
+    "faithfulness_note": "not computed: no faithfulness_fn supplied (pending)",
+    "latency": {
+      "mean_ms": 0.4478566666629528,
+      "p50_ms": 0.5322865000039201,
+      "p95_ms": 0.7156763499779117,
+      "n": 12
+    },
+    "peak_rss_mb": 218.3,
+    "benchmark_is_synthetic": true
+  },
+  "dense": {
+    "status": "PENDING: run with --dense (needs HF model download)"
+  },
+  "hybrid": {
+    "status": "PENDING: run with --dense (needs HF model download)"
+  }
+}

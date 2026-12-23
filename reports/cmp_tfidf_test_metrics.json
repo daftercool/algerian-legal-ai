@@ -1,0 +1,149 @@
+{
+  "model": "tfidf_logreg",
+  "split": "test",
+  "data_is_synthetic": true,
+  "metrics": {
+    "accuracy": 0.36666666666666664,
+    "macro_precision": 0.3424603174603174,
+    "macro_recall": 0.3666666666666667,
+    "macro_f1": 0.34269619269619267,
+    "n": 30,
+    "per_class": {
+      "legal_question": {
+        "precision": 0.25,
+        "recall": 0.4,
+        "f1": 0.3076923076923077,
+        "support": 5
+      },
+      "document_request": {
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "f1": 0.6666666666666666,
+        "support": 5
+      },
+      "procedure_info": {
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4,
+        "support": 5
+      },
+      "complaint": {
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1": 0.5,
+        "support": 5
+      },
+      "small_talk": {
+        "precision": 0.16666666666666666,
+        "recall": 0.2,
+        "f1": 0.18181818181818182,
+        "support": 5
+      },
+      "out_of_scope": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      }
+    }
+  },
+  "by_language": {
+    "ar": {
+      "n": 6,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.3333333333333333,
+      "low_sample_warning": false
+    },
+    "arabizi": {
+      "n": 6,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.19444444444444442,
+      "low_sample_warning": false
+    },
+    "darja": {
+      "n": 6,
+      "accuracy": 0.16666666666666666,
+      "macro_f1": 0.16666666666666666,
+      "low_sample_warning": false
+    },
+    "en": {
+      "n": 6,
+      "accuracy": 0.5,
+      "macro_f1": 0.38888888888888884,
+      "low_sample_warning": false
+    },
+    "fr": {
+      "n": 6,
+      "accuracy": 0.5,
+      "macro_f1": 0.4444444444444444,
+      "low_sample_warning": false
+    }
+  },
+  "confusion": {
+    "labels": [
+      "legal_question",
+      "document_request",
+      "procedure_info",
+      "complaint",
+      "small_talk",
+      "out_of_scope"
+    ],
+    "matrix": [
+      [
+        2,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        4,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        2,
+        0
+      ]
+    ]
+  },
+  "latency": {
+    "mean_ms": 0.7056182999917837,
+    "p50_ms": 0.6984900000475136,
+    "p95_ms": 0.7803968499786151,
+    "n": 30
+  },
+  "peak_rss_mb": 244.1
+}

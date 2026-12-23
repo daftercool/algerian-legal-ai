@@ -1,0 +1,12 @@
+{"id": "q01", "query": "Quelle est la durée maximale d'une location de vélo ?", "language": "fr", "answerable": true, "gold": [{"title": "fixture_fr", "article": "4"}], "synthetic": true}
+{"id": "q02", "query": "How long can I rent a bike before extra fees apply?", "language": "en", "answerable": true, "gold": [{"title": "fixture_fr", "article": "4"}], "synthetic": true, "notes": "Cross-lingual: EN query over FR/AR corpus. Lexical BM25 is expected to fail; dense multilingual retrieval should help."}
+{"id": "q03", "query": "ما هي رسوم الاشتراك السنوية؟", "language": "ar", "answerable": true, "gold": [{"title": "fixture_ar", "article": "3"}], "synthetic": true}
+{"id": "q04", "query": "que faire en cas de perte du vélo", "language": "fr", "answerable": true, "gold": [{"title": "fixture_fr", "article": "5"}], "synthetic": true}
+{"id": "q05", "query": "كم مدة حفظ البيانات الشخصية؟", "language": "ar", "answerable": true, "gold": [{"title": "fixture_ar", "article": "7"}], "synthetic": true}
+{"id": "q06", "query": "Quelle amende pour stationnement hors station ?", "language": "fr", "answerable": true, "gold": [{"title": "fixture_fr", "article": "6"}], "synthetic": true}
+{"id": "q07", "query": "ما عقوبة ركن الدراجة خارج المحطات؟", "language": "ar", "answerable": true, "gold": [{"title": "fixture_ar", "article": "6"}], "synthetic": true}
+{"id": "q08", "query": "Comment s'inscrire au service et quelle pièce fournir ?", "language": "fr", "answerable": true, "gold": [{"title": "fixture_fr", "article": "2"}], "synthetic": true}
+{"id": "q09", "query": "Quels sont les droits d'un salarié en cas de licenciement abusif ?", "language": "fr", "answerable": false, "gold": [], "synthetic": true}
+{"id": "q10", "query": "ما هي شروط تسجيل علامة تجارية؟", "language": "ar", "answerable": false, "gold": [], "synthetic": true}
+{"id": "q11", "query": "What is the capital of France?", "language": "en", "answerable": false, "gold": [], "synthetic": true}
+{"id": "q12", "query": "Quelle réduction pour les étudiants ?", "language": "fr", "answerable": true, "gold": [{"title": "fixture_fr", "article": "3"}], "synthetic": true}
